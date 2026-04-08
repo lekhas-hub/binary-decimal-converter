@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Binary to Decimal Converter</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f0f4f8;
+            padding-top: 100px;
+        }
+
+        .box {
+            background: white;
+            width: 350px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 80%;
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin-top: 15px;
+        }
+
+        #result {
+            margin-top: 20px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>Binary to Decimal Converter</h1>
+
+        <input type="text" id="binary" placeholder="Enter binary number">
+
+        <br>
+
+        <button onclick="convert()">Convert</button>
+
+        <div id="result"></div>
+    </div>
+
+    <script>
+        function convert() {
+            let binary = document.getElementById("binary").value;
+
+            if (binary === "") {
+                alert("Please enter a binary number");
+                return;
+            }
+
+            let decimal = parseInt(binary, 2);
+
+            document.getElementById("result").innerText =
+                "Decimal Value: " + decimal;
+        }
+    </script>
+
+</body>
+</html>
